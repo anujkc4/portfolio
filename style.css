@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    height: 75vh;
+   width: 100vw;
+   
+}
+
+
+nav {
+    background: #222;
+    color: #fff;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00adb5;
+}
+
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+#iamge{
+    height: 75vh;
+    width: 100vw;
+}
+#home {
+    background: url("hills.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #010101;
+    height: 100vh;  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+
+#home h1 {
+    font-size: 3rem;
+}
+
+#home p {
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
+
+#myphoto{
+    margin-top: 20px;
+    height: 250px;
+    width: 250px;
+}
+.projects {
+    margin-top: 20px;
+}
+
+#contact a{
+    text-decoration: none;
+    color: black;
+}
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+form input,
+form textarea {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background: #00adb5;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    background: #007b83;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+
+@media (max-width: 992px) {
+  #home h1 {
+    font-size: 2.2rem;
+  }
+  #home p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  nav ul li {
+    margin: 10px 0;
+  }
+
+  #myphoto {
+    height: 200px;
+    width: 200px;
+  }
+}
+
+@media (max-width: 480px) {
+  #home h1 {
+    font-size: 1.8rem;
+  }
+  #home p {
+    font-size: 0.9rem;
+  }
+  form {
+    width: 90%;
+  }
+  #myphoto {
+    height: 150px;
+    width: 150px;
+  }
+}
